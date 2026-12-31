@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Carnet de recettes</string>
+    <string name="edit_recipe">Modifier</string>
+    <string name="delete_recipe">Supprimer</string>
+</resources>

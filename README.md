@@ -6,10 +6,6 @@ Application Android native (Java) réalisée pour le TP de **Programmation Mobil
 > **Sujet 15 :** Ingrédients et photo du plat prise avec la caméra.
 > **Règle testée :** les quantités sont recalculées selon le nombre de personnes.
 
-<<<<<<< Updated upstream
-
-=======
->>>>>>> Stashed changes
 ## Fonctionnalités
 
 - **Liste des recettes** : recherche par nom de plat ou par ingrédient, vignette photo,

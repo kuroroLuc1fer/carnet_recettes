@@ -6,13 +6,6 @@ Application Android native (Java) réalisée pour le TP de **Programmation Mobil
 > **Sujet 15 :** Ingrédients et photo du plat prise avec la caméra.
 > **Règle testée :** les quantités sont recalculées selon le nombre de personnes.
 
-## Membres du groupe
-
-| Nom complet | Matricule | Rôle |
-|-------------|-----------|------|
-| Lonjamuzi Felix (eliot) | _à compléter_ | Développement |
-| _Membre 2_ | _à compléter_ | _à compléter_ |
-| _Membre 3_ | _à compléter_ | _à compléter_ |
 
 ## Fonctionnalités
 

@@ -6,7 +6,10 @@ Application Android native (Java) réalisée pour le TP de **Programmation Mobil
 > **Sujet 15 :** Ingrédients et photo du plat prise avec la caméra.
 > **Règle testée :** les quantités sont recalculées selon le nombre de personnes.
 
+<<<<<<< Updated upstream
 
+=======
+>>>>>>> Stashed changes
 ## Fonctionnalités
 
 - **Liste des recettes** : recherche par nom de plat ou par ingrédient, vignette photo,
@@ -77,11 +80,19 @@ app/src/main/java/com/luc1fer/carnet_recettes/
 
 ## Captures d'écran
 
-| Liste des recettes | Formulaire | Fiche recette |
-|--------------------|------------|---------------|
-| _screenshots/liste.png_ | _screenshots/formulaire.png_ | _screenshots/fiche.png_ |
+| Liste vide | Liste des recettes | Choix de la photo |
+|:---:|:---:|:---:|
+| <img src="screenshots/home.jpg" width="240"> | <img src="screenshots/list.jpg" width="240"> | <img src="screenshots/image-method.jpg" width="240"> |
 
-_(Ajouter les captures d'écran dans le dossier `screenshots/`.)_
+| Formulaire rempli | Fiche recette : quantités recalculées (× 1.5) |
+|:---:|:---:|
+| <img src="screenshots/fill.jpg" width="300"> | <img src="screenshots/edit.jpg" width="300"> |
+
+- `home.jpg` — état vide de l'écran d'accueil.
+- `list.jpg` — liste des recettes avec photo, nombre de personnes et nombre d'ingrédients.
+- `image-method.jpg` — choix de la photo : caméra ou galerie.
+- `fill.jpg` — formulaire avec photo, ingrédients et unités.
+- `edit.jpg` — fiche « Desert » passée de 4 à 6 personnes : `1.5 kg → 2.25 kg` et `1 kg → 1.5 kg` (badge `× 1.5`).
 
 ## Lancer le projet
 

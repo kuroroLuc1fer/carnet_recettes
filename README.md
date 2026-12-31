@@ -115,6 +115,6 @@ L'APK release est joint à la page **Releases** du dépôt GitHub
 
 ## Remarque sur la technologie
 
-Le TP demandait Flutter ; à la demande explicite du responsable du groupe, cette
+Le TP demandait Flutter ; à la demande explicite de l'auteur, cette
 version est écrite en **Java natif Android** (même architecture MVVM, mêmes écrans,
 même règle, mêmes tests unitaires, mêmes livrables).
